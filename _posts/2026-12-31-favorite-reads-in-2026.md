@@ -3,7 +3,6 @@ layout: post
 title: Favorite Reads of 2026
 type: post
 ---
-# Favorite Reads of 2026
 
 This year I read [44 books](https://www.goodreads.com/user/year_in_books/2026/48474315) totaling more than 24,000 pages. That's more than last year, which seems fitting given how much of my reading revolved around progression. Apparently, my enjoyment of helping people grow as an engineering leader carries over into my reading habits. The fictional version just involves more magic and considerably fewer meetings. Dungeons, time loops, and superhero schools all scratch the same itch: I love stories about people figuring things out and getting better.
 
